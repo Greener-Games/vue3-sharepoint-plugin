@@ -1,3 +1,10 @@
+# [1.2.0](https://github.com/Greener-Games/vue3-sharepoint-plugin/compare/v1.1.5...v1.2.0) (2026-12-21)
+
+
+### Features
+
+* implement ModernRestSharePointClient with odata=nometadata ([#14](https://github.com/Greener-Games/vue3-sharepoint-plugin/issues/14)) ([6116535](https://github.com/Greener-Games/vue3-sharepoint-plugin/commit/6116535dea58f1a51f91ae0723c926596a6b8c69))
+
 ## [1.1.5](https://github.com/Greener-Games/vue3-sharepoint-plugin/compare/v1.1.4...v1.1.5) (2026-10-05)
 
 
